@@ -6,7 +6,7 @@ requires-python = ">=3.11,<3.12"
 [dependency-groups]
 dev = [
     "iso8601>=2.1.0",
-    "homeassistant==2023.9.0",
+    "homeassistant==2024.3.3",
     "python-dateutil>=4.0.0",
     "mutagen>=1.47.0",
     "numpy>=1.26.0",
